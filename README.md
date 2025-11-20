@@ -1,48 +1,26 @@
-ShopCo Mobile Theme — Assignment Submission
+# ShopCo Mobile WordPress Theme  
+This theme is custom-developed for the WordPress assignment.
 
-This is a custom WordPress theme built for the assignment.
-The theme recreates the mobile homepage of the provided Figma design using dynamic content powered by ACF + WooCommerce.
+## Features
+- Dynamic announcement bar (ACF)
+- Dynamic hero banner (image, heading, paragraph, CTA button)
+- Dynamic brand logos (ACF or Brand CPT fallback)
+- Dynamic New Arrivals section (WooCommerce category)
+- Mobile-first layout matching supplied Figma design
 
-Features Implemented
+## How to edit homepage content
+1. Go to Dashboard → Pages → Homepage  
+2. Edit fields under "Homepage Fields"
+3. Update:
+   - Announcement bar text
+   - Hero image, heading, subheading and button
+   - Brand logos
+   - New arrivals product category
 
-Dynamic Announcement Bar
+## Requirements
+- WordPress
+- WooCommerce
+- ACF Free
 
-Dynamic Header
-
-Fully dynamic Hero Section (Image, Title, Subheading, CTA)
-
-Dynamic Brand Logos (via Brand CPT or ACF)
-
-Dynamic "New Arrivals" section (auto-fetches WooCommerce products from selected category)
-
-
-Admin-Friendly CMS
-
-Business user can update everything from the Homepage page fields
-
-No coding required to change images, text, buttons, or product category
-
-
-Tech Stack
-
-WordPress
-
-ACF Free
-
-WooCommerce
-
-Custom Theme (no builders)
-
-
-How to Use
-
-1. Install theme in wp-content/themes/
-
-
-2. Activate under Appearance → Themes
-
-
-3. Set homepage under Settings → Reading
-
-
-4. Edit homepage fields under Pages → Homepage
+## File Structure
+/wp-content/themes/shopco-mobile
